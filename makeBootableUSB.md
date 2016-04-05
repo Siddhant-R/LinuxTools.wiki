@@ -13,6 +13,8 @@ Vmware may not inherently support booting from a USB Device.
 Solution :- 
 * Use Plop BootManager : Download - Website: http://www.plop.at/en/bootmanager.htm
 * Download the plpbt-x.x.x.zip file and unzip it
-* Edit Virtual Machine Settings so that 
-** CD/DVD uses an iso image, plpbt.iso
-** (Important) USB Controller, Compatibility is set to USB2.0
+* Edit Virtual Machine Settings so that :- 
+* CD/DVD uses an iso image, plpbt.iso
+* (Important) USB Controller, Compatibility is set to USB2.0
+* Make sure your USB drive is connected to VM
+* Start the VM and you should see a menu. Choose USB with and press ENTER
